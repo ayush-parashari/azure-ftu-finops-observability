@@ -1,0 +1,8 @@
+{
+  "properties": {
+    "displayName": "Require Private Endpoints for Azure OpenAI & AI Services",
+    "policyType": "Custom",
+    "mode": "All",
+    "description": "Enforces Zero Trust network isolation across AI Services Landing Zone."
+  }
+}

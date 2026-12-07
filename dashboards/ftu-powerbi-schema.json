@@ -1,0 +1,4 @@
+{
+  "dataset": "FTU_Chargeback_Metrics",
+  "tables": ["TenantUsage", "TokenConsumption", "CostAllocation"]
+}
